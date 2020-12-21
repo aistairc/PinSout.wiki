@@ -1,6 +1,6 @@
 Welcome to the PinSout wiki!
 
-This wiki has brief documents about how to use PinSout
+This wiki has brief documents about how to use PinSout  
 [[1. PlyTo3Dmodel]]  
 [[2. Batch_Inference]]  
 [[3. Plane_RANSAC]]  
