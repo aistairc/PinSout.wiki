@@ -41,7 +41,7 @@ make_graph_info = MakingGraph(surface_list)
 * get_room_graph: To find the cycle form the graph and make the CityGML data
     - To search for line information matching in self.atomic_list using the node information included in cycles_list
     - To make Wall, floor, and ceiling information using the bottom and top information of each line information
-    - To make CityGML Room data using the room ( wall, floor, ceiling ) information ( __)
+    - To make CityGML Room data using the room ( wall, floor, ceiling ) information ( __PointCloud_To_CityGML.MakeRoomObject()__)
     - Parameter 
         |  <center>Name</center> |  <center>Type</center> |  <center>Default</center> |  <center>Description</center> |
         |:--------:|:--------:|:--------:|:--------:|
